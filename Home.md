@@ -1,0 +1,3 @@
+Welcome to the ICS491Security wiki!
+
+'The Banker App' is a secure way to create and monitor a banking account. Here you can securely create an account with a unique banking account number and password. From there you can deposit or withdraw from the banking total or just monitor the overall total amount of the account. Future implementations will include a recurring payment that will simulate a weekly or monthly paycheck.
